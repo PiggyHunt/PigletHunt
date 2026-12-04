@@ -11,6 +11,7 @@ Make sure you have the following installed:
 
 - HxD [(Download)](https://mh-nexus.de/en/hxd/)
 - PIGGY: Hunt Client [(Download)](https://mega.nz/folder/1qt02byb#ZxDqEQh3sZLvNCPRpeY4yw)
+- Piglet Hunt Client [(Download)](https://mega.nz/file/Uj1jmToL#FnwlwuaHgCEVK3oL3m6Lh9s9vbcyK2iIU8GGnojG4Jc)
 
 ---
 
