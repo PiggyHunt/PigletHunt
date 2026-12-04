@@ -47,7 +47,30 @@ dotnet beam deploy release --comment "<description of the change>"
 
 ## Setting up content
 
+For a fresh realm, create the local `global` manifest and pull the realm's existing global content:
+
 ```powershell
 dotnet beam content new-manifest global
-dotnet beam content publish
+dotnet beam content sync --manifest-ids global --sync-created --sync-modified --sync-conflicts --sync-deleted
+```
+
+If `dotnet beam content list-manifests` already shows `global` under `localManifests`, skip `new-manifest`.
+
+Publish the local `global` manifest to the realm's public content manifest:
+
+```powershell
+dotnet beam content publish --manifest-ids global
+```
+
+Verify the result:
+
+```powershell
+dotnet beam content list-manifests
+dotnet beam content status --show-up-to-date
+```
+
+The live public manifest can also be checked at:
+
+```text
+https://api.beamable.com/basic/content/manifest/public?cid=<CID>&pid=<PID>
 ```
