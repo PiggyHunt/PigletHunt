@@ -74,3 +74,6 @@ The live public manifest can also be checked at:
 ```text
 https://api.beamable.com/basic/content/manifest/public?cid=<CID>&pid=<PID>
 ```
+
+## Commerce Configuration
+Upload the contents of catalog.json into Commerce Configuration.
