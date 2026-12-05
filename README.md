@@ -5,6 +5,12 @@ This repository uses the normal Beamable API instead of locally hosting the APIs
 
 ---
 
+Join the Discord server for support or create a pull request:      
+- https://dsc.gg/piglethunt
+- https://discord.gg/t3z44BRk69
+
+---
+
 ## Requirements     
 
 Make sure you have the following installed:
